@@ -4,5 +4,5 @@
 - **Riccardo Vittimberga** – [@Rvittimberga](https://github.com/Rvittimberga)
 
 
-# DatascienceLab
+# DataScienceLab
 Article classification project
