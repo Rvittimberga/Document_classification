@@ -5,4 +5,4 @@
 
 
 # DataScienceLab
-Article classification project
+Article classification project, implementing a full pipeline leveraging our theorethical knowledge acquired during the course
